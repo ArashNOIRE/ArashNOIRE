@@ -26,14 +26,12 @@ The Probably Excessive Save Format, an overengineered binary save format for gam
 - Reverse Engineering
 - Game Preservation
 - Game Modding
-- C# Development
 - Classic GTA Series
 
 ## Currently Working On
 
-- GTA Modding Research
-- Learning C#
-- Monogame Game Development
+- Study
+- Learning C
 
 ---
 
