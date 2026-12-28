@@ -1,8 +1,6 @@
-# Hi, I'm Arash
+# Hi, I'm Arash | NOIRE
 
-I enjoy reverse engineering, game modding, and creating tools for classic games.
-
-Most of my work focuses on understanding how games work internally, preserving technical knowledge, and building utilities that help me to learn games under hood.
+I enjoy reverse engineering, game modding, and creating tools for classic games(mostly GTA).
 
 ## Featured Projects
 
@@ -15,9 +13,6 @@ A Python application that recreates the behavior of GTA III and Vice City radio 
 ### ADF Audio Tool
 Research and tooling for GTA Vice City radio audio files and formats.
 
-### PassMan
-A lightweight password manager written in Python.
-
 ### PXS
 The Probably Excessive Save Format, an overengineered binary save format for games.
 
@@ -28,10 +23,8 @@ The Probably Excessive Save Format, an overengineered binary save format for gam
 - Game Modding
 - Classic GTA Series
 
-## Currently Working On
-
-- Study
-- Learning C
+## Current Focus
+Learning C.
 
 ---
 
